@@ -429,7 +429,7 @@ def do_factorio_server(repo, mod_source_path, factorio_root, server_dir, space_a
         else:
             # Don't clobber the other settings.
             sys.exit(
-                "ERROR: " + host_yaml_path + " already exists but isn't configured correctly. Please add this configuration to factorio_options:\n"
+                "ERROR: " + host_yaml_path + " already exists but isn't configured correctly. Please add this configuration to factorio_space_age_options:\n"
                 "  executable: " + json.dumps(factorio_launch_script)
             )
     except FileNotFoundError:
