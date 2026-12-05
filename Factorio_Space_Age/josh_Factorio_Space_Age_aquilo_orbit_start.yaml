@@ -40,10 +40,10 @@ requires:
   # Traps/Filler #
   ################
   filler_count: '4'
-  filler_physical_projectile_damage_weight: '5'
-  filler_stronger_explosives_weight: '5'
-  filler_asteroid_productivity_weight: '1'
-  filler_health_weight: '1'
+  filler_physical_projectile_damage_weight: '0'
+  filler_stronger_explosives_weight: '0'
+  filler_asteroid_productivity_weight: '5'
+  filler_health_weight: '0'
   filler_low_density_structure_productivity_weight: '1'
   filler_mining_productivity_weight: '1'
   filler_plastic_bar_productivity_weight: '1'
@@ -52,5 +52,5 @@ requires:
   filler_rocket_fuel_productivity_weight: '1'
   filler_rocket_part_productivity_weight: '1'
   filler_steel_plate_productivity_weight: '1'
-  filler_worker_robots_speed_weight: '1'
+  filler_worker_robots_speed_weight: '5'
   inventory_spill_trap_weight: '1'
